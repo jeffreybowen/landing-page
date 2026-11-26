@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-21T17:52:51.056Z",
+  "generatedAt": "2026-11-26T19:59:41.297Z",
   "source": "https://www.youtube.com/feeds/videos.xml?channel_id=UCrh1Ih1lL0Xc4fAUfbR3KaA",
   "channelUrl": "https://www.youtube.com/@JeffreyBowen",
   "channelTitle": "Jeffrey Bowen",
@@ -8,6 +8,28 @@
     "availableInFeed": 15
   },
   "videos": [
+    {
+      "id": "wosNxrZ-SNY",
+      "title": "Inside an 1857 Brick Rowhouse in the Beacon Hill of Chelsea",
+      "published": "2026-11-26T13:48:53+00:00",
+      "publishedText": "November 2026",
+      "isShort": true,
+      "url": "https://www.youtube.com/shorts/wosNxrZ-SNY",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/wosNxrZ-SNY",
+      "thumb": "https://i.ytimg.com/vi/wosNxrZ-SNY/hqdefault.jpg",
+      "thumbLarge": "https://i.ytimg.com/vi/wosNxrZ-SNY/maxresdefault.jpg"
+    },
+    {
+      "id": "tetCOKUto4Y",
+      "title": "Historic 1857 Brick Rowhouse | 23 Medford St Chelsea MA | $699,000",
+      "published": "2026-11-26T13:46:48+00:00",
+      "publishedText": "November 2026",
+      "isShort": false,
+      "url": "https://www.youtube.com/watch?v=tetCOKUto4Y",
+      "embedUrl": "https://www.youtube-nocookie.com/embed/tetCOKUto4Y",
+      "thumb": "https://i.ytimg.com/vi/tetCOKUto4Y/hqdefault.jpg",
+      "thumbLarge": "https://i.ytimg.com/vi/tetCOKUto4Y/maxresdefault.jpg"
+    },
     {
       "id": "fFjmTCxm2XY",
       "title": "Priced Below the 2-Bedroom Line — 100 Broadway, Unit 6, Chelsea, MA 02150 — MLS #73597924",
@@ -51,28 +73,6 @@
       "embedUrl": "https://www.youtube-nocookie.com/embed/sgC-nMHhsBk",
       "thumb": "https://i.ytimg.com/vi/sgC-nMHhsBk/hqdefault.jpg",
       "thumbLarge": "https://i.ytimg.com/vi/sgC-nMHhsBk/maxresdefault.jpg"
-    },
-    {
-      "id": "sVzhscFmuJQ",
-      "title": "The Imperial, 100 Broadway, Chelsea — Roof Deck Skyline Views & the 111 at the Door #Shorts",
-      "published": "2026-11-03T02:20:49+00:00",
-      "publishedText": "November 2026",
-      "isShort": true,
-      "url": "https://www.youtube.com/shorts/sVzhscFmuJQ",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/sVzhscFmuJQ",
-      "thumb": "https://i.ytimg.com/vi/sVzhscFmuJQ/hqdefault.jpg",
-      "thumbLarge": "https://i.ytimg.com/vi/sVzhscFmuJQ/maxresdefault.jpg"
-    },
-    {
-      "id": "pGYCifeLCL8",
-      "title": "100 Broadway, Unit 6, Chelsea — The Imperial in 15 Seconds | $365,000 #Shorts",
-      "published": "2026-11-03T01:39:39+00:00",
-      "publishedText": "November 2026",
-      "isShort": true,
-      "url": "https://www.youtube.com/shorts/pGYCifeLCL8",
-      "embedUrl": "https://www.youtube-nocookie.com/embed/pGYCifeLCL8",
-      "thumb": "https://i.ytimg.com/vi/pGYCifeLCL8/hqdefault.jpg",
-      "thumbLarge": "https://i.ytimg.com/vi/pGYCifeLCL8/maxresdefault.jpg"
     }
   ]
 }
